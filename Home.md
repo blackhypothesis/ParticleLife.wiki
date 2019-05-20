@@ -6,6 +6,7 @@ Key Assignment:
 * [E] hide - show editor
 * [R] Randomize particle forces
 * [S] Shuffle particles
+* [P] Pause
 * [T] enable - disable hyperthreading
 * [0-7] Number of particle types
 * [A] toggle between one particle type and several types
