@@ -3,6 +3,7 @@ Particle Life - A Game of Life Made of Particles: https://www.youtube.com/watch?
 For the graphical output I am using SFML: https://www.sfml-dev.org/
 ![](https://user-images.githubusercontent.com/47571080/58021375-09283f00-7b0b-11e9-8674-e3692b827b5b.PNG)
 Key Assignment:
+* [E] hide - show editor
 * [R] Randomize particle forces
 * [S] Shuffle particles
 * [T] enable - disable hyperthreading
