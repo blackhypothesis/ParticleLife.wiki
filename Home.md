@@ -8,6 +8,7 @@ Key Assignment:
 * [S] Shuffle particles
 * [P] Pause
 * [T] enable - disable hyperthreading
+* [Y] change number of threads
 * [0-7] Number of particle types
 * [A] toggle between one particle type and several types
 * [UP] [DOWN] increase - decrease the number of particles
